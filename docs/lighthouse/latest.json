@@ -1,20 +1,20 @@
 {
   "url": "https://rubo6.dev/",
-  "measuredAt": "2026-11-28T19:01:42.926Z",
-  "runner": "github-actions#46178797591",
+  "measuredAt": "2026-11-29T19:18:43.651Z",
+  "runner": "github-actions#46299974832",
   "mobile": {
-    "performance": 94,
+    "performance": 93,
     "accessibility": 100,
     "bestPractices": 92,
     "seo": 100,
-    "lcpMs": 2819,
-    "fcpMs": 1949,
-    "speedIndexMs": 2022,
+    "lcpMs": 3036,
+    "fcpMs": 1866,
+    "speedIndexMs": 1866,
     "tbtMs": 0,
     "cls": 0,
-    "benchmarkIndex": 3736,
+    "benchmarkIndex": 2990,
     "lighthouseVersion": "13.6.0",
-    "fetchTime": "2026-11-28T19:00:52.076Z",
+    "fetchTime": "2026-11-29T19:18:05.029Z",
     "failedAudits": [
       {
         "id": "errors-in-console",
@@ -31,15 +31,15 @@
     ],
     "lcp": {
       "element": "section#sky > div.sky-wrap > picture > img.sky-bg",
-      "timeToFirstByte": 244,
-      "resourceLoadDelay": 183,
-      "resourceLoadDuration": 152,
-      "elementRenderDelay": 58
+      "timeToFirstByte": 193,
+      "resourceLoadDelay": 97,
+      "resourceLoadDuration": 52,
+      "elementRenderDelay": 103
     },
     "runs": [
+      79,
       93,
-      94,
-      98
+      93
     ]
   },
   "desktop": {
@@ -47,14 +47,14 @@
     "accessibility": 100,
     "bestPractices": 92,
     "seo": 100,
-    "lcpMs": 670,
-    "fcpMs": 345,
-    "speedIndexMs": 659,
+    "lcpMs": 675,
+    "fcpMs": 543,
+    "speedIndexMs": 737,
     "tbtMs": 0,
     "cls": 0,
-    "benchmarkIndex": 4002,
+    "benchmarkIndex": 2948,
     "lighthouseVersion": "13.6.0",
-    "fetchTime": "2026-11-28T19:01:32.480Z",
+    "fetchTime": "2026-11-29T19:18:32.925Z",
     "failedAudits": [
       {
         "id": "errors-in-console",
@@ -71,10 +71,10 @@
     ],
     "lcp": {
       "element": "section#sky > div.sky-wrap > picture > img.sky-bg",
-      "timeToFirstByte": 143,
-      "resourceLoadDelay": 86,
-      "resourceLoadDuration": 148,
-      "elementRenderDelay": 165
+      "timeToFirstByte": 157,
+      "resourceLoadDelay": 139,
+      "resourceLoadDuration": 134,
+      "elementRenderDelay": 198
     }
   }
 }
